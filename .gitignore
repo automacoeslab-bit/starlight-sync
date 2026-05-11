@@ -1,0 +1,7 @@
+node_modules/
+starlight-template/node_modules/
+starlight-template/dist/
+starlight-template/.astro/
+starlight-template/astro.config.mjs
+.env
+data/projects.json
