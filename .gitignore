@@ -5,3 +5,7 @@ starlight-template/.astro/
 starlight-template/astro.config.mjs
 .env
 data/projects.json
+*.log
+logs/
+.DS_Store
+tmp/
